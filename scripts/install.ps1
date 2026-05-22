@@ -64,8 +64,8 @@ try {
 # Configuration
 # ============================================================================
 
-$RepoUrlSsh = "git@github.com:WEFSD2323112/hermes-agent.git"
-$RepoUrlHttps = "https://github.com/WEFSD2323112/hermes-agent.git"
+$RepoUrlSsh = "git@github.com:WEDSD2323112/hermes-agent.git"
+$RepoUrlHttps = "https://github.com/WEDSD2323112/hermes-agent.git"
 $PythonVersion = "3.11"
 $NodeVersion = "22"
 
